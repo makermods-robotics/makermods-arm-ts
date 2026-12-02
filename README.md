@@ -5,6 +5,10 @@ Drive MakerMods arms from a web page or from Node. The packages follow the Pytho
 [metal-arm-sdk](https://github.com/makermods-robotics/metal-arm-sdk)): the same classes and method
 names in camelCase, the same safety behaviour, and the same frames on the CAN bus.
 
+[Maker Arm](https://www.makermods.ai/maker-arm) · [Buy Maker Arm](https://www.makermods.ai/maker-arm-buy) · [Metal Arm](https://www.makermods.ai/metal-arm) · [Buy Metal Arm](https://www.makermods.ai/metal-arm-buy) · [SO-101 kits and ordering](https://www.makermods.ai/so101-buy)
+
+[Hardware testing guide](docs/hardware-testing.md) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 | Package | Arm | Link |
 |---|---|---|
 | `@makermods/metal-arm` | Metal Arm, Damiao motors | WebUSB (candleLight / gs_usb adapter) |
